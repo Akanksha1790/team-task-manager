@@ -120,13 +120,6 @@ The included `railway.toml` runs:
   - View projects they belong to
   - Update status only for tasks assigned to them
 
-## Submission checklist
-
-- Live Railway URL
-- GitHub repository
-- README
-- 2–5 minute demo video
-
 ## Suggested demo flow
 
 1. Sign up as admin
